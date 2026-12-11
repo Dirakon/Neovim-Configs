@@ -5,8 +5,7 @@ vim.api.nvim_create_autocmd("FileType", {
 	end
 })
 
--- TODO: on save?
-local disableRoslynClient = not nixCats('useCsharpierOverRoslynFormat')
+local disableRoslynClient = not nixInfo(false, "info", "useCsharpierOverRoslynFormat")
 local filter_fmt = function(client)
 	if client.name == "nixd" then
 		return false

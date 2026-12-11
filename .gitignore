@@ -3,3 +3,6 @@
 
 # Llm agent
 .llm-agent
+
+# Nix build output
+result

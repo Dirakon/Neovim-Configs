@@ -30,7 +30,7 @@ vim.lsp.config('lua_ls', {
       formatters = { ignoreComments = true },
       signatureHelp = { enabled = true },
       diagnostics = {
-        globals = { 'nixCats' },
+        globals = { 'nixInfo' },
         disable = { 'missing-fields' },
       },
       telemetry = { enabled = false },
@@ -42,7 +42,7 @@ vim.lsp.enable('lua_ls')
 vim.lsp.config('ts_ls', {
   init_options = {
     hostInfo = 'neovim',
-    tsserver = { path = nixCats('tsPath') },
+    tsserver = { path = nixInfo(nil, "info", "tsPath") },
   },
 })
 vim.lsp.enable('ts_ls')
@@ -84,5 +84,4 @@ if vim.loop.fs_stat("project.godot") then
 end
 
 require("myLuaConf.LSPs.dotnet").add_dotnet() -- c#
--- require("myLuaConf.LSPs.fss").add_fss(servers) -- fss
 require('myLuaConf.LSPs.noneLs')

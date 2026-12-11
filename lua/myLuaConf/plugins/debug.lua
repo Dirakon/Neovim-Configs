@@ -1,7 +1,5 @@
 local dap, dapui = require("dap"), require("dapui")
 
--- dap.set_log_level('DEBUG')
-
 dap.adapters.coreclr = {
   type = 'executable',
   command = 'netcoredbg',
@@ -25,11 +23,7 @@ dap.configurations.cs = {
   },
 }
 
--- doesn't work yet... TODO
--- require("easy-dotnet.netcoredbg").register_dap_variables_viewer()
-
 dapui.setup()
-
 -- > it will use the word under the cursor, or if in visual mode, the currently highlighted text.
 vim.keymap.set({ 'n', 'v', 'x' }, '<leader>di', dapui.eval, { noremap = true, silent = true, desc = '[D]ebug [I]nfo' })
 vim.keymap.set(

@@ -67,7 +67,3 @@ require("transparent").setup({
     -- Also the user event "TransparentClear" will be triggered
     on_clear = function() end,
 })
-
---vim.cmd("TransparentEnable")
--- For some reason cannot automaticaly toggle it - have to do it once manually.
--- TODO: figure out how to auto enable it

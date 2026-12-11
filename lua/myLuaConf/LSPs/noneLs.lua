@@ -1,6 +1,6 @@
 local null_ls = require('null-ls')
 
-local enable_csharpier = nixCats('useCsharpierOverRoslynFormat')
+local enable_csharpier = nixInfo(false, "info", "useCsharpierOverRoslynFormat")
 local null_ls_sources = {
   null_ls.builtins.formatting.black,
   null_ls.builtins.formatting.nixfmt,

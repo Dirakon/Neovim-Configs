@@ -1,6 +1,6 @@
 local function calculateServerPath()
-    local net9RoslynPath = nixCats('net9RoslynPath')
-    local net10RoslynPath = nixCats('net10RoslynPath')
+    local net9RoslynPath = nixInfo(nil, "info", "net9RoslynPath")
+    local net10RoslynPath = nixInfo(nil, "info", "net10RoslynPath")
 
     -- Based on environment variable:
     if os.getenv("USE_NET10_ROSLYN") then

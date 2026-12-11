@@ -1,6 +1,6 @@
 {
     "diagnostics.globals": [
-        "nixCats",
+        "nixInfo",
         "vim"
     ]
 }
