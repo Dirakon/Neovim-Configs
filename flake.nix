@@ -12,10 +12,10 @@
 
 
     # Might need to lock roslyn cuz of dotnet versioning idk
-    roslynLock.url = "github:nixos/nixpkgs/94def634a20494ee057c76998843c015909d6311";
+    roslynLock.url = "github:nixos/nixpkgs/nixos-unstable";
 
     # Other versions have some python problems, will look in future
-    postingLock.url = "github:nixos/nixpkgs/3016b4b15d13f3089db8a41ef937b13a9e33a8df";
+    postingLock.url = "github:nixos/nixpkgs/nixos-unstable";
 
     # neovim-nightly-overlay = {
     #   url = "github:nix-community/neovim-nightly-overlay";
@@ -62,8 +62,8 @@
         let
           configFile = pkgs.writeText ".lazygit-config" ''
             git:
-              pagers:
-                - pager: ${pkgs.delta}/bin/delta -s --dark --paging=never
+              diffRenderers:
+                - command: ${pkgs.delta}/bin/delta -s --dark --paging=never
             os:
               edit: 'dev -- {{filename}}'
               editAtLine: 'dev +{{line}} -- {{filename}}'
