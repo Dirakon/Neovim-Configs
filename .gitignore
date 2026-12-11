@@ -1,2 +1,5 @@
 # Direnv
 .direnv
+
+# Llm agent
+.llm-agent
