@@ -4,6 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     nixCats.url = "github:BirdeeHub/nixCats-nvim";
+    nixWrapperModules.url = "github:nix-community/nix-wrapper-modules";
 
     fss = {
       url = "git+file:fss";
