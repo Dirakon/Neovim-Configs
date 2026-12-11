@@ -18,12 +18,11 @@
   };
 
   outputs =
-    {
-      self,
-      nixpkgs,
-      nixWrapperModules,
-      postingLock,
-      ...
+    { self
+    , nixpkgs
+    , nixWrapperModules
+    , postingLock
+    , ...
     }@inputs:
     let
       forAllSystems = nixpkgs.lib.genAttrs nixpkgs.lib.platforms.all;

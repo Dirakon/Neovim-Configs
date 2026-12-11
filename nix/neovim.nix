@@ -1,9 +1,8 @@
 { fss }:
-{
-  config,
-  pkgs,
-  wlib,
-  ...
+{ config
+, pkgs
+, wlib
+, ...
 }:
 let
   custom = import ./custom-packages.nix { inherit pkgs; };
